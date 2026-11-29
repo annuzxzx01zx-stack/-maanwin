@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>MAANWIN — Free Games</title>
+<style>
+:root{--bg:#0d0d0f;--panel:#171719;--gold:#e4bd62;--gold2:#f5dc9a;--muted:#aaa;--line:#3b3220}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#292215 0,#101012 38%,#0b0b0d 100%);color:#f7f3e9;font-family:Arial,Helvetica,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#101012ed;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.nav{max-width:1100px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:27px;font-weight:900;letter-spacing:3px;color:var(--gold);text-decoration:none}.tag{font-size:11px;color:#cdbb8a;letter-spacing:2px}
+.pill{border:1px solid #76602d;color:var(--gold2);border-radius:30px;padding:7px 12px;font-size:12px}
+main{max-width:1100px;margin:auto;padding:28px 20px 60px}
+.hero{border:1px solid var(--line);border-radius:22px;padding:34px 28px;background:linear-gradient(120deg,#242017,#151516 65%);box-shadow:0 18px 50px #0007}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:11px;font-weight:bold}.hero h1{font-size:clamp(32px,6vw,56px);margin:12px 0;color:var(--gold2)}.hero p{color:#c8c4ba;max-width:560px;line-height:1.6;margin:0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{background:linear-gradient(135deg,#f3d78e,#c69a3d);border:0;color:#17130a;padding:11px 17px;border-radius:10px;font-weight:bold;cursor:pointer}.btn.secondary{background:#25221b;border:1px solid #65532d;color:var(--gold2)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:32px 0 15px}.section-head h2{margin:0;font-size:23px}.section-head span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat( auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:linear-gradient(160deg,#1d1d1f,#141416);border:1px solid #35302a;border-radius:16px;padding:17px;min-height:178px;display:flex;flex-direction:column;transition:.18s}
+.card:hover{transform:translateY(-3px);border-color:#9b7b3b;box-shadow:0 12px 28px #0006}.card button{min-height:44px}.game-area button{min-height:42px}.game-area button:disabled{opacity:.55;cursor:not-allowed}.emoji{font-size:30px}.card h3{margin:12px 0 6px;color:var(--gold2)}.card p{margin:0 0 15px;color:#aaa;font-size:13px;line-height:1.45;flex:1}.card button{align-self:flex-start}
+.profile{margin-top:24px;background:#171719;border:1px solid var(--line);border-radius:16px;padding:17px;display:flex;justify-content:space-between;gap:15px;align-items:center}.profile p{margin:5px 0 0;color:#aaa;font-size:13px}.profile strong{color:var(--gold2)}
+footer{text-align:center;color:#777;font-size:12px;padding:22px;border-top:1px solid #29251d}
+.modal{display:none;position:fixed;inset:0;background:#000c;z-index:10;padding:18px;align-items:center;justify-content:center}.modal.show{display:flex}.dialog{width:min(520px,100%);max-height:90vh;overflow:auto;background:#171719;border:1px solid #80652e;border-radius:18px;padding:20px;box-shadow:0 20px 80px #000}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.dialog h2{margin:0;color:var(--gold2)}.close{background:#292929;color:#fff;border:1px solid #555;border-radius:8px;padding:7px 11px;cursor:pointer}.game-area{margin-top:18px;background:#101012;border:1px solid #393126;border-radius:13px;padding:18px;min-height:180px}.game-area button,.game-area input{margin:5px}.game-area input{background:#222;color:#fff;border:1px solid #77633a;border-radius:8px;padding:10px;width:110px}.game-area .big{font-size:28px;color:var(--gold2);font-weight:bold}.game-area p{color:#ccc;line-height:1.5}.muted{color:#999;font-size:12px}
+@media(max-width:560px){.nav{padding:13px 15px}.brand{font-size:22px}.hero{padding:25px 20px}.profile{align-items:flex-start;flex-direction:column}}
+
+.ad-slot{margin:22px 0;padding:18px 12px;text-align:center;border:1px dashed #76602d;border-radius:14px;background:#171613;color:#d8c28b}
+.ad-slot span{font-size:10px;letter-spacing:2px;font-weight:bold}
+.ad-slot p{margin:8px 0 0;color:#aaa;font-size:12px}
+
+</style>
+</head>
+<body>
+<header><div class="nav"><a class="brand" href="#">MAANWIN</a><span class="pill">FREE DEMO GAMES</span></div></header>
+<main>
+<section class="hero">
+ <div class="eyebrow">WELCOME TO YOUR PLAY ZONE</div>
+ <h1>Play. Explore. Enjoy.</h1>
+ <p>Welcome to MAANWIN — a collection of simple, free mini-games. Choose a game and have fun. No deposits, betting, or real-money prizes.</p>
+ <div class="actions"><button class="btn" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">Explore Games</button><button class="btn secondary" onclick="showProfile()">Demo Profile</button></div>
+</section>
+
+<div class="ad-slot" aria-label="Advertisement placeholder">
+  <span>ADVERTISEMENT SPACE</span>
+  <p>Yahan future mein approved ads dikh sakte hain.</p>
+</div>
+
+<div class="section-head" id="games"><h2>🎮 Free Games</h2><span>10 mini-games · No payment needed</span></div>
+<section class="grid" id="gameGrid"></section>
+<section class="profile" id="profile"><div><strong>👤 Demo Player</strong><p>Guest profile · Progress stays on this page only</p></div><span class="pill">LEVEL 1</span></section>
+</main>
+<footer>© 2026 MAANWIN · Made for fun · Free demo games only · No real-money play</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="dialog"><div class="dialog-head"><h2 id="gameTitle">Game</h2><button class="close" onclick="closeGame()">Close ✕</button></div><div class="game-area" id="gameArea"></div></div></div>
+<script>
+const games=[
+['🔢','Number Guess','Guess the secret number from 1 to 10.'],
+['✊','Rock Paper Scissors','Play a quick round against the computer.'],
+['⭕','Tic Tac Toe','Get three marks in a row. Play against a friend on this device.'],
+['🧠','Memory Match','Find the matching pairs.'],
+['👆','Tap Challenge','Tap the button as many times as you can in 10 seconds.'],
+['➗','Math Sprint','Solve five quick math questions.'],
+['🎨','Color Match','Choose the color named on the screen.'],
+['🔤','Word Scramble','Unscramble a simple word.'],
+['⚡','Reaction Test','Wait for green, then tap as quickly as you can.'],
+['🎲','Dice Roll','Roll a virtual dice and see what you get.']
+];
+const grid=document.getElementById('gameGrid');
+games.forEach((g,i)=>{let c=document.createElement('article');c.className='card';c.innerHTML=`<div class="emoji">${g[0]}</div><h3>${i+1}. ${g[1]}</h3><p>${g[2]}</p><button class="btn" onclick="openGame(${i})">Play Now</button>`;grid.appendChild(c)});
+const modal=document.getElementById('modal'),area=document.getElementById('gameArea');
+function openGame(i){document.getElementById('gameTitle').textContent=games[i][1];modal.classList.add('show');({0:numberGame,1:rpsGame,2:tttGame,3:memoryGame,4:tapGame,5:mathGame,6:colorGame,7:wordGame,8:reactionGame,9:diceGame}[i])()}
+function closeGame(){modal.classList.remove('show');area.innerHTML=''}
+modal.addEventListener('click',e=>{if(e.target===modal)closeGame()});
+function numberGame(){let n=1+Math.floor(Math.random()*10);area.innerHTML=`<p>I'm thinking of a number from 1 to 10.</p><input id="guess" type="number" min="1" max="10" placeholder="Your guess"><button class="btn" onclick="checkGuess(${n})">Check</button><p id="result"></p>`}
+function checkGuess(n){let v=Number(document.getElementById('guess').value);document.getElementById('result').textContent=v===n?'🎉 Correct! Great guess.':v<n?'Try a higher number.':'Try a lower number.'}
+function rpsGame(){area.innerHTML=`<p>Choose your move:</p><button class="btn secondary" onclick="rps('Rock')">✊ Rock</button><button class="btn secondary" onclick="rps('Paper')">✋ Paper</button><button class="btn secondary" onclick="rps('Scissors')">✌️ Scissors</button><p id="rpsResult"></p>`}
+function rps(x){let a=['Rock','Paper','Scissors'][Math.floor(Math.random()*3)],w=x===a?'It is a tie!':(x==='Rock'&&a==='Scissors'||x==='Paper'&&a==='Rock'||x==='Scissors'&&a==='Paper')?'You win!':'Computer wins!';document.getElementById('rpsResult').textContent=`You: ${x} · Computer: ${a}. ${w}`}
+function tttGame(){let b=Array(9).fill('');let turn='X';area.innerHTML=`<p>Two-player demo. Take turns on this device.</p><div id="board" style="display:grid;grid-template-columns:repeat(3,70px);gap:6px"></div><p id="tttStatus">X's turn</p><button class="btn secondary" onclick="tttGame()">Restart</button>`;let board=document.getElementById('board');b.forEach((_,i)=>{let x=document.createElement('button');x.className='btn secondary';x.style.height='65px';x.style.fontSize='24px';x.textContent='';x.onclick=()=>{if(b[i]||winner(b))return;b[i]=turn;x.textContent=turn;if(winner(b))document.getElementById('tttStatus').textContent=turn+' wins!';else if(b.every(Boolean))document.getElementById('tttStatus').textContent='It is a draw!';else{turn=turn==='X'?'O':'X';document.getElementById('tttStatus').textContent=turn+"'s turn"}};board.appendChild(x)})}
+function winner(b){return [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].some(([a,b1,c])=>b[a]&&b[a]===b[b1]&&b[a]===b[c])}
+function memoryGame(){let vals=['🍋','🍇','🍒','⭐'];let a=[...vals,...vals].sort(()=>Math.random()-.5),first=null,lock=false,matched=0;area.innerHTML='<p>Tap two cards to find matching pairs.</p><div id="mem" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px"></div><p id="memStatus">Pairs found: 0/4</p>';let board=document.getElementById('mem');a.forEach(v=>{let b=document.createElement('button');b.className='btn secondary';b.style.height='55px';b.textContent='?';b.onclick=()=>{if(lock||b.textContent!=='?')return;b.textContent=v;if(!first)first={v,b};else{if(first.v===v){matched++;first=null;document.getElementById('memStatus').textContent=`Pairs found: ${matched}/4`;if(matched===4)document.getElementById('memStatus').textContent='You found every pair! 🎉'}else{lock=true;let f=first;first=null;setTimeout(()=>{b.textContent='?';f.b.textContent='?';lock=false},700)}}};board.appendChild(b)})}
+function tapGame(){
+  if(window.tapTimer) clearTimeout(window.tapTimer);
+  window.tapActive=false; window.tapScore=0;
+  area.innerHTML=`<p>Tap as many times as you can in 10 seconds. Press Start when you're ready.</p><div class="big" id="score">0</div><button class="btn" id="tap" disabled onclick="tapCount()">TAP!</button><p id="tapStatus">Ready?</p><button class="btn secondary" onclick="startTap()">Start / Reset</button>`;
+  window.tapCount=()=>{if(window.tapActive){window.tapScore++;document.getElementById('score').textContent=window.tapScore}};
+  window.startTap=()=>{
+    if(window.tapTimer) clearTimeout(window.tapTimer);
+    window.tapScore=0; window.tapActive=true;
+    document.getElementById('score').textContent='0';
+    document.getElementById('tap').disabled=false;
+    document.getElementById('tapStatus').textContent='Go! 10 seconds starts now.';
+    window.tapTimer=setTimeout(()=>{
+      window.tapActive=false;
+      const button=document.getElementById('tap');
+      if(button) button.disabled=true;
+      const status=document.getElementById('tapStatus');
+      if(status) status.textContent='Time up! Your score: '+window.tapScore;
+    },10000);
+  };
+}
+function mathGame(){let q=0,score=0;area.innerHTML=`<div id="mathQ"></div><input id="mathA" type="number" placeholder="Answer"><button class="btn" onclick="mathCheck()">Submit</button><p id="mathStatus"></p>`;nextMath();window.mathCheck=()=>{let ans=Number(document.getElementById('mathA').value);if(ans===window.mathAns)score++;q++;if(q===5){document.getElementById('mathQ').innerHTML=`<div class="big">Finished!</div>`;document.getElementById('mathStatus').textContent=`Your score: ${score}/5`;return}nextMath()};function nextMath(){let a=1+Math.floor(Math.random()*10),b=1+Math.floor(Math.random()*10);window.mathAns=a+b;document.getElementById('mathQ').innerHTML=`<div class="big">${a} + ${b} = ?</div>`;document.getElementById('mathA').value='';document.getElementById('mathStatus').textContent=`Question ${q+1} of 5 · Score ${score}`}}
+function colorGame(){let names=['RED','BLUE','GREEN','PURPLE'];let target=names[Math.floor(Math.random()*4)],shown=names[Math.floor(Math.random()*4)];area.innerHTML=`<p>Tap the button matching this word:</p><div class="big">${target}</div><div id="colors"></div><p id="colorStatus"></p>`;let box=document.getElementById('colors');names.forEach(n=>{let b=document.createElement('button');b.className='btn secondary';b.textContent=n;b.onclick=()=>document.getElementById('colorStatus').textContent=n===target?'Correct! 🎉':'Not quite. Try again!';box.appendChild(b)})}
+function wordGame(){let words=['PLANET','GARDEN','SCHOOL','FRIEND','PUZZLE'],w=words[Math.floor(Math.random()*words.length)],scr=w;while(scr===w){scr=w.split('').sort(()=>Math.random()-.5).join('')};area.innerHTML=`<p>Unscramble this word:</p><div class="big">${scr}</div><input id="wordAnswer" placeholder="Your answer"><button class="btn" onclick="wordCheck('${w}')">Check</button><p id="wordStatus"></p>`}
+function wordCheck(w){document.getElementById('wordStatus').textContent=document.getElementById('wordAnswer').value.trim().toUpperCase()===w?'Correct! 🎉':'Try again!'}
+function reactionGame(){
+  if(window.reactTimer) clearTimeout(window.reactTimer);
+  window.reactReady=false; window.reactWaiting=false;
+  area.innerHTML=`<p>Press Start, wait for the button to turn green, then tap it as quickly as you can. Don't tap early!</p><button class="btn secondary" id="react" onclick="reactStart()">Start</button><p id="reactStatus">Ready when you are.</p>`;
+  window.reactStart=()=>{
+    if(window.reactTimer) clearTimeout(window.reactTimer);
+    const b=document.getElementById('react');
+    if(!b) return;
+    window.reactReady=false; window.reactWaiting=true;
+    b.disabled=true; b.textContent='Wait for green…'; b.style.background='';
+    document.getElementById('reactStatus').textContent='Wait for the color to change.';
+    window.reactTimer=setTimeout(()=>{
+      if(!document.getElementById('react')) return;
+      window.reactWaiting=false; window.reactReady=true;
+      b.disabled=false; b.textContent='TAP NOW!';
+      b.style.background='#2b8c54'; window.reactTime=Date.now();
+    },1200+Math.random()*2800);
+  };
+  window.reactTap=()=>{
+    const b=document.getElementById('react');
+    if(!b) return;
+    if(window.reactWaiting){
+      clearTimeout(window.reactTimer); window.reactWaiting=false;
+      b.disabled=false; b.textContent='Try again'; b.style.background='';
+      document.getElementById('reactStatus').textContent='Too soon! Wait for green next time.';
+      b.onclick=()=>reactionGame(); return;
+    }
+    if(window.reactReady){
+      const elapsed=Date.now()-window.reactTime; window.reactReady=false;
+      b.textContent='Play again'; b.style.background='';
+      document.getElementById('reactStatus').textContent='Your reaction time: '+elapsed+' ms. Great try!';
+      b.onclick=()=>reactionGame();
+    }
+  };
+  document.getElementById('react').onclick=window.reactStart;
+  document.getElementById('react').addEventListener('click',()=>{if(window.reactReady||window.reactWaiting) window.reactTap()});
+}
+function diceGame(){area.innerHTML=`<div class="big" id="dice">🎲</div><button class="btn" onclick="rollDice()">Roll Dice</button><p id="diceStatus">Tap to roll.</p>`;window.rollDice=()=>{let n=1+Math.floor(Math.random()*6);document.getElementById('dice').textContent=['⚀','⚁','⚂','⚃','⚄','⚅'][n-1];document.getElementById('diceStatus').textContent='You rolled a '+n+'!'}}
+function showProfile(){document.getElementById('profile').scrollIntoView({behavior:'smooth'})}
+</script>
+</body></html>
